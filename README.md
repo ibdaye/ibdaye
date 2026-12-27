@@ -1,6 +1,6 @@
 
 ### Hi there 👋, my name is Ibibo
-I am a Product Manager 👨🏾‍💻. 
+I am a Senior Product & Programme Manager 👨🏾‍💻. 
 
 
 - 📫 How to reach me: ibibofubara@gmail.com 
